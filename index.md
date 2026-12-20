@@ -1,6 +1,5 @@
 ---
-title: sagannのGitHub.ioページ
-page.title: sagannのGitHub.ioページ
+title: トップページ
 ---
 
 ## 公開しているツール
