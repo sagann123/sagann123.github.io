@@ -1,4 +1,5 @@
 ---
+site.title: sagannのGitHub.ioページ
 title: sagannのGitHub.ioページ
 ---
 
