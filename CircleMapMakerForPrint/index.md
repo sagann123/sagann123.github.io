@@ -143,9 +143,7 @@ PDFには、下部生成エリアに表示されている地図とサークル�
 ### 開発者連絡先
 sagann
 
-X（旧Twitter）：[sagann](https://x.com/sagann)
-
-Gmail：[sagann123@gmail.com](mailto:sagann123@gmail.com)
-
-はてなブロク：[sagann](https://sagann.hatenablog.com/)
+- X（旧Twitter）：[sagann](https://x.com/sagann)
+- Gmail：[sagann123@gmail.com](mailto:sagann123@gmail.com)
+- はてなブロク：[sagann](https://sagann.hatenablog.com/)
 
